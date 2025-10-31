@@ -28,7 +28,7 @@ export default function TechStack() {
     { href: "", name: 'Introduction' },
     { href: "tech-stack", name: 'Skills' },
     { href: "Projects", name: 'Projects' },
-    { href: "stats", name: 'Stats' },
+    { href: "stats", name: 'Git Stats' },
   ];
 
 

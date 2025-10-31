@@ -9,7 +9,7 @@ export default function PortfolioLayout() {
     { href: "", name: 'Introduction' },
     { href: "tech-stack", name: 'Skills' },
     { href: "Projects", name: 'Projects' },
-    { href: "stats", name: 'Stats' },
+    { href: "stats", name: 'Git Stats' },
   ];
 
 
